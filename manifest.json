@@ -1,6 +1,6 @@
 {
     "name": "CDRM",
-    "version_number": "1.2.0",
+    "version_number": "1.2.1",
     "website_url": "https://github.com/pZacca/CDRM",
     "description": "CDRM - quality-of-life + horror modpack for Lethal Company v81. FacilityMeltdown, CodeRebirth, Biodiversity, Mirage and a custom menu theme.",
     "dependencies": [
@@ -34,7 +34,7 @@
         "Lordfirespeed-OdinSerializer-2024.2.2700",
         "xilophor-StaticNetcodeLib-1.2.0",
         "EliteMasterEric-Coroner-2.4.1",
-        "ZTM-KilledByAFake-1.0.0",
+        "ZTM-KilledByAFake-1.0.1",
         "FlipMods-BetterStamina-1.5.7",
         "TwinDimensionalProductions-CoilHeadStare-1.1.0",
         "mattymatty-MonkeyInjectionLibrary-1.0.2",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- Package metadata: website_url now points to the GitHub repository
+  (https://github.com/pZacca/CDRM). Bumped KilledByAFake to 1.0.1.
+  No gameplay changes.
+
 ## 1.2.0
 
 - Added KilledByAFake (ZTM): when a Masked kills a player, the performance report
