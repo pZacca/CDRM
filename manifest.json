@@ -1,7 +1,7 @@
 {
     "name": "CDRM",
     "version_number": "1.2.0",
-    "website_url": "https://thunderstore.io/c/lethal-company/",
+    "website_url": "https://github.com/pZacca/CDRM",
     "description": "CDRM - quality-of-life + horror modpack for Lethal Company v81. FacilityMeltdown, CodeRebirth, Biodiversity, Mirage and a custom menu theme.",
     "dependencies": [
         "BepInEx-BepInExPack-5.4.2305",
